@@ -1,0 +1,15 @@
+{
+  "name": "browser-harness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Drive the container's Chromium from scripts or the command line",
+  "scripts": {
+    "setup": "./setup.sh",
+    "shot": "node cli.mjs shot",
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.56.0"
+  }
+}
